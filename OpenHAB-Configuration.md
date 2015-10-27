@@ -25,11 +25,11 @@ The HeaterStatus above is persisted using rrd4j, the configuration is [here](../
 The sitemaps define the other items to show as well.
 
 #Alarm rule
-The rule for pushing a notification using Pushover is defined in [heater.rules](../blob/master/openhab/configurations/rules) 
+The rule for pushing a notification using Pushover is defined in [heater.rules](../blob/master/openhab/configurations/rules/heater.rules) 
 The preconfition is that Pushover is set up in openhab.config
 
 #Rules for start time and run time
-The Arduino only send events when the burner status changes. To determine the time it takes to start, and how long time the burner is running the rules in [heaterState.rules](../blob/master/openhab/configurations/rules) is used.
+The Arduino only send events when the burner status changes. To determine the time it takes to start, and how long time the burner is running the rules in [heaterState.rules](../blob/master/openhab/configurations/rules/heaterState.rules) is used.
 The rules must be running for this to work, it will not update start- or run time, if you restart OpenHAB or reload the rules while the burner is running.
 The events are timestamped, and the time difference is found. Since OpenHAB does not have the notion of a time interval, a time type is used instead. While not conceptually correct, it is an easy way to display a time (interval).
 The rules update StartTimeInterval and RunTimeInterval defined in [Home.items](../blob/master/openhab/configurations/items/Home.items)
