@@ -6,7 +6,7 @@ Alarms are sent to smartphones or PC's using Pushover. In the OpenHAB control pa
 <a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/Burner.jpg" align="left" width="200" ></a>
 <a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/Screenshot.png" align="center" width="200" ></a>
 
-<a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/chart.png" align="right" width="600" ></a>
+<a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/chart.png" align="left" width="600" ></a>
 
 
 
