@@ -1,5 +1,3 @@
-###OpenHAB Configuration
-
 The openhab configuration excerpt from the configuration files are in the [repository](../blob/master/openhab)
 
 #Bindings
