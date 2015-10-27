@@ -1,7 +1,7 @@
 The openhab configuration excerpt from the configuration files are in the [repository](../blob/master/openhab)
 
 #Bindings
-In the file Home.items the interesting stuff are the bindings and the maps.
+In the file [Home.items](../blob/master/openhab/configurations/items/Home.items) the interesting stuff are the bindings and the maps.
 
 The binding for the alarm is 
 ```
