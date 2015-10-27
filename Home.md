@@ -6,8 +6,8 @@ Alarms are sent to smartphones or PC's using Pushover. In the OpenHAB control pa
 The project aims at an non-invasive approach to monitor of the pellet burner control panel. I use photoresistors in a 3D printed fixture, mounted in front the pellet burner control panel, to monitor the state of the LEDs. The burner control panel has a dedicated alarm output, that is used.
 
 This wiki contains the following sections:
-* 3D printed fixture
-* Arduino code
-* Wiring of the Arduino
-* OpenHAB configuration
+* [3D printed fixture](3D-printed-fixture)
+* [Arduino code](Arduino-code)
+* [Wiring of the Arduino](Wiring-of-the-Arduino)
+* [OpenHAB Configuration](OpenHAB-Configuration)
 
