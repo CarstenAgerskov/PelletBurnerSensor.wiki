@@ -5,7 +5,8 @@ Alarms are sent to smartphones or PC's using Pushover. In the OpenHAB control pa
 
 <a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/Burner.jpg" align="left" width="200" ></a>
 <a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/Screenshot.png" align="center" width="200" ></a>
-<a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/chart.png" align="right" width="200" ></a>
+
+<a href="url"><img src="https://raw.githubusercontent.com/wiki/CarstenAgerskov/PelletBurnerSensor/Images/chart.png" align="right" width="600" ></a>
 
 The project aims at an non-invasive approach to monitor of the pellet burner control panel. I use photoresistors in a 3D printed fixture, mounted in front the pellet burner control panel, to monitor the state of the LEDs. The burner control panel has a dedicated alarm output, that is used.
 
