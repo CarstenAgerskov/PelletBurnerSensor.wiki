@@ -4,5 +4,5 @@ It is still possible to see the LEDs on the control panel.
 
 ![](Images/Mechanical.jpg)
 
-![](../blob/master/3Dprint/PBMonitorPhotoResistorHolder.stl)
+[](../blob/master/3Dprint/PBMonitorPhotoResistorHolder.stl)
 
