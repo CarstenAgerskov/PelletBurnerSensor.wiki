@@ -22,6 +22,8 @@ The PBMonitor.map translates the run states mentioned in the [Arduino code](Ardu
 
 The HeaterStatus above is persisted using rrd4j, the configuration is [here](../blob/master/openhab/configurations/persistence). That makes it possible possible to graph the status in OpenHAB. I use a 24 hour graph defined in [default.sitemap](../blob/master/openhab/configurations/sitemaps).
 
+![](Images/chart.png)
+
 The sitemaps define the other items to show as well.
 
 #Alarm rule
